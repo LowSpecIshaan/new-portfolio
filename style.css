@@ -142,6 +142,14 @@ body,
     overflow: auto;
 }
 
+.txt img{
+    -webkit-user-drag: none;
+    user-drag: none;
+    width: 150px !important;
+    max-width: none !important;
+    height: 150px;
+}
+
 .dir {
     position: fixed;
     top: 50%;

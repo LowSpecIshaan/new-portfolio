@@ -246,7 +246,6 @@ function openFolder(folderId) {
     console.log(folderId + " Clicked!");
     if (folderId === "meButton") {
         txtTitle.textContent = `I:\\me.txt`;
-        txtContent.innerHTML = "Ishaan Gupta;<br><br>CS undergrad;<br>2024-2028;<br><br>Full Stack Dev;<br>Freelancer;<br><br>I like to create;<br>Still trying to figure out how CSS works;<br><br>--> <a href='resume.pdf' target='blank' style='color:rgb(155, 210, 255); text-decoration: none;'>resume</a> <--<br><br>--> <a href='contact' target='blank' style='color:rgb(155, 210, 255); text-decoration: none;'>contact</a> <--";
         txtEl.classList.remove("hidden");
     }
     if (folderId === "skillsButton") {
